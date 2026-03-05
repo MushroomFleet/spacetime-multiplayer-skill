@@ -151,25 +151,3 @@ If you use this codebase in your research or project, please cite:
 
 [![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
 
-
-### Academic Citation
-
-If you use this codebase in your research or project, please cite:
-
-```bibtex
-@software{spacetime_multiplayer_skill,
-  title = {Spacetime Multiplayer Skill: A Claude skill for staging SpacetimeDB multiplayer integration},
-  author = {[Drift Johnson]},
-  year = {2025},
-  url = {https://github.com/MushroomFleet/spacetime-multiplayer-skill},
-  version = {1.0.0}
-}
-```
-
-### Donate:
-
-[![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
-
-### Donate:
-
-[![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
