@@ -1,6 +1,6 @@
 # 🚀 spacetime-multiplayer-skill
 
-A **Claude skill** that analyses a singleplayer web game codebase or implementation plan and produces a detailed, staged, project-specific multiplayer integration plan using [SpacetimeDB](https://spacetimedb.com/).
+A **Claude skill** that analyses a singleplayer web game codebase or implementation plan and produces a detailed, staged, project-specific multiplayer integration plan using [SpacetimeDB](https://spacetimedb.com/). you can sign up with my referral link if you like: [https://spacetimedb.com/?referral=MushroomFleet](https://spacetimedb.com/?referral=MushroomFleet)
 
 ---
 
